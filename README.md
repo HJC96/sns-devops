@@ -1,5 +1,7 @@
 # sns-devops
 
+> **출처**: 강의 실습 저장소 [apieceofcoding/sns-devops](https://github.com/apieceofcoding/sns-devops)의 코드로 시작했습니다. 원본 코드와 이 README의 실습 안내는 원저작자의 것이고, 원본에는 라이선스가 표시되어 있지 않습니다(2026-12-23 확인). 저는 강의를 따라가며 매니페스트와 설정을 더했습니다. 코드를 가져다 쓰려면 원본 저장소를 확인해 주세요.
+
 배포와 관측 가능성 강의에서 Kubernetes 매니페스트와 Helm values를 작성하는 저장소입니다.
 `main`에는 최신 실습 안내와 전체 실행 스크립트가 있어요. Kubernetes 안내 문서도 처음부터 제공하며, 매니페스트와 Helm values는 02강부터 직접 추가합니다.
 
